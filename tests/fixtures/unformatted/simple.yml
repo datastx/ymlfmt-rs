@@ -1,0 +1,14 @@
+key:  value
+other:   thing
+nested:
+  child:  value
+  list:
+    -  item1
+    -   item2
+    -  item3
+
+empty_value:
+  trailing:
+
+# A comment
+more: stuff

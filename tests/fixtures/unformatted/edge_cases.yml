@@ -1,0 +1,32 @@
+---
+# Edge cases for ymlfmt
+
+# Empty Jinja
+empty_expr: {{ }}
+
+# Jinja in key position
+{{ dynamic_key }}: value
+
+# Jinja inline with text
+prefix_{{ var }}_suffix: value
+
+# Multiple Jinja on one line
+both: {{ a }} and {{ b }}
+
+# Jinja comment
+{# This is a Jinja comment #}
+key: value
+
+# Whitespace control variants
+{%- if x -%}
+trimmed: {{ y }}
+{%- endif -%}
+
+# Nested structure with Jinja
+parent:
+  {% for child in children %}
+  - name: {{ child.name }}
+    nested:
+      deep: {{ child.deep_value }}
+  {% endfor %}
+...

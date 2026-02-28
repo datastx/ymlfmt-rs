@@ -1,0 +1,14 @@
+# ymlfmt configuration
+indent = 2
+max_line_length = 120
+yaml_quote_style = "preserve"
+jinja_quote_style = "double"
+jinja_normalize_whitespace = true
+jinja_operator_spacing = true
+jinja_comma_spacing = true
+jinja_strip_parens = true
+final_newline = true
+allow_multiple_empty_lines = false
+
+include_patterns = ["*.yml", "*.yaml"]
+exclude_patterns = ["node_modules/**", ".git/**", "target/**"]

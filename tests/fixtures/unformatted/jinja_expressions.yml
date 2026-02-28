@@ -1,0 +1,9 @@
+simple: {{ variable }}
+with_filter: {{ name|upper }}
+with_default: {{ var('key','default_value') }}
+nested_call: {{ ref('model') }}
+complex: "{{ config(materialized='table',tags=['daily']) }}"
+concatenation: {{ a~b~c }}
+spaced_badly: {{ref('model')}}
+extra_spaces: {{  ref( 'model' ,  'alias' )  }}
+multi_filter: {{ name|trim|upper }}

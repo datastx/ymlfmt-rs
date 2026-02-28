@@ -1,0 +1,8 @@
+key: value
+# ymlfmt:off
+badly:  formatted
+  wrong:   indent
+# ymlfmt:on
+good:  formatted
+nested:
+  child:  value

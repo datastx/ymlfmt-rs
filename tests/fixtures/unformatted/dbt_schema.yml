@@ -1,0 +1,17 @@
+version: 2
+models:
+  - name: {{ model_name }}
+    description:  "{{ doc('model_description') }}"
+    columns:
+      {% for col in columns %}
+      - name: {{col.name}}
+        description: "{{col.description}}"
+        tests:
+          - not_null
+          {% if col.is_unique %}
+          - unique
+          {% endif %}
+      {% endfor %}
+    config:
+      materialized: "{{ var('materialization',   'table') }}"
+      tags: ["{{ var( 'tag1' ) }}" ,  "{{ var('tag2') }}"]

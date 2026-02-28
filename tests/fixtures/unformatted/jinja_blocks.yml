@@ -1,0 +1,18 @@
+{% if feature_enabled %}
+feature_config:
+  enabled: true
+  value: {{ feature_value }}
+{% else %}
+feature_config:
+  enabled: false
+{% endif %}
+
+items:
+  {% for item in items %}
+  - name: {{ item.name }}
+    value: {{ item.value|default('none') }}
+  {% endfor %}
+
+{%- if  condition -%}
+trimmed: value
+{%- endif -%}
